@@ -1,0 +1,106 @@
+@import "colors.css";
+
+* {
+  min-height: 0;
+  min-width: 0;
+  font-family: Lexend, "JetBrainsMono NFP";
+  font-size: 12px;
+  font-weight: 600;
+  color: @on_surface;
+}
+
+window#waybar {
+  transition-property: background-color;
+  transition-duration: 0.5s;
+  background-color: transparent;
+}
+
+#workspaces button {
+  transition: all 375ms ease-in-out;
+  padding: 0.3rem 0.6rem;
+  margin: 0.4rem 0.25rem;
+  border-radius: 6px;
+  background-color:  @secondary_container;
+  border: 1px solid @tertiary;
+  color: @on_surface_variant;
+}
+
+#workspaces button:hover {
+  background-color: @primary;
+  color: @on_primary;
+  border: 1px solid @primary;
+}
+
+#workspaces button.active {
+
+  background-color: @primary;
+  color: @primary;
+  min-width: 20px;
+  border: 1px solid @primary;
+}
+
+#workspaces button.active label {
+  color: @on_primary;
+}
+
+#workspaces button.urgent {
+  background-color: @error_container;
+  color: @on_error_container;
+  border: 1px solid @error;
+}
+
+#clock,
+#battery,
+#backlight,
+#pulseaudio,
+#network,
+#custom-logo,
+#bluetooth,
+#custom-spotify,
+#custom-notification,
+#cpu,
+#tray,
+/*#memory,*/
+#window,
+#mpris {
+  padding: 0.3rem 0.6rem;
+  margin: 0.4rem 0.25rem;
+  border-radius: 6px;
+  background-color: @secondary_container;
+  color: @on_tertiary_container;
+  border: 1px solid @tertiary;
+}
+
+#mpris.playing {
+  color: @secondary;
+}
+
+#mpris.paused {
+  color: @on_surface_variant;
+}
+
+#pulseaudio.muted {
+  color: @on_surface_variant;
+}
+
+window#waybar.empty #window {
+  background-color: transparent;
+}
+
+#battery {
+    color: @on_surface;
+    border-radius: 6px;
+    margin-right: 5px;
+    border-left: 10px;
+}
+#battery.warning {
+    color: @tertiary;
+}
+#battery.critical {
+    color: @error;
+} 
+
+tooltip {
+  background-color: @background;
+  border: 2px solid @primary;
+}

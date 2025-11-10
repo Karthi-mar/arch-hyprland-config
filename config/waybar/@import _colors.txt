@@ -1,0 +1,265 @@
+@import "colors.css";
+
+* {
+  min-height: 0;
+  min-width: 0;
+  font-family: Lexend, "JetBrainsMono NFP";
+  font-size: 12px;
+  font-weight: 600;
+}
+
+window#waybar {
+  transition-property: background-color;
+  transition-duration: 0.5s;
+  /* background-color: #1e1e2e; */
+  /* background-color: #181825; */
+  background-color: transparent;
+  /* background-color: rgba(24, 24, 37, 0.6); */
+}
+
+#workspaces button {
+  transition: all 375ms ease-in-out;
+  padding: 0.3rem 0.6rem;
+  margin: 0.4rem 0.25rem;
+  border-radius: 6px;
+  /* background-color: #181825; */
+  background-color: alpha (black,0.5);
+  color: @on_surface;
+}
+
+#workspaces button:hover {
+  color: #1e1e2e;
+  background-color: #cdd6f4;
+}
+
+#workspaces button.active {
+  background-color: #cdd6f4;
+  color: black;
+  min-width: 25px;
+}
+
+#workspaces button.urgent {
+  background-color: #1e1e2e;
+  color: #f38ba8;
+}
+
+#clock,
+#battery,
+#backlight,
+#pulseaudio,
+#network,
+#custom-logo,
+#bluetooth,
+#custom-spotify,
+#custom-notification,
+#cpu,
+#tray,
+/*#memory,*/
+#window,
+#mpris {
+  padding: 0.3rem 0.6rem;
+  margin: 0.4rem 0.25rem;
+  border-radius: 6px;
+  /* background-color: #181825; */
+  background-color: alpha (black,0.5);
+}
+
+#mpris.playing {
+  color: @on_surface;
+}
+
+#mpris.paused {
+  color: @on_surface;
+}
+
+#custom-sep {
+  padding: 0px;
+  color: @on_surface;
+}
+
+window#waybar.empty #window {
+  background-color: transparent;
+}
+
+#cpu {
+  color: @on_surface;
+}
+
+/*#memory {
+  color: #cba6f7;
+}*/
+
+#clock {
+  color: @on_surface;
+}
+
+#clock.simpleclock {
+  color: @on_surface;
+}
+
+#window {
+  color: @on_surface;
+}
+
+#network {
+    color: @on_surface;
+}
+
+#pulseaudio {
+  color: @on_surface;
+}
+
+#pulseaudio.muted {
+  color: @on_surface;
+}
+
+#custom-logo {
+  color: @on_surface;
+}
+
+#bluetooth{
+    color: @on_surface;
+}
+
+#backlight{
+    color: @on_surface;
+}
+#battery {
+    color: #a6e3a1;
+    border-radius: 6px;
+    margin-right: 5px;
+    border-left: 10px;
+}
+#battery.warning {
+    color: #FFA500;
+}
+#battery.critical {
+    color: #F00;
+} 
+
+tooltip {
+  background-color: @background;
+  border: 2px solid @on_surface;
+}
+
+
+
+
+
+
+
+second iteration 
+
+
+
+@import "colors.css";
+
+* {
+  min-height: 0;
+  min-width: 0;
+  font-family: Lexend, "JetBrainsMono NFP";
+  font-size: 12px;
+  font-weight: 600;
+  /* Use the high-contrast text color for everything */
+  color: @on_surface;
+}
+
+window#waybar {
+  transition-property: background-color;
+  transition-duration: 0.5s;
+  /* The bar itself is transparent */
+  background-color: transparent;
+}
+
+#workspaces button {
+  transition: all 375ms ease-in-out;
+  padding: 0.3rem 0.6rem;
+  margin: 0.4rem 0.25rem;
+  border-radius: 6px;
+  /* Use a solid, themed background for all modules */
+  background-color:  @surface_container_highest;
+  /* Use the dimmed text color for inactive workspaces */
+  color: @on_surface_variant;
+}
+
+#workspaces button:hover {
+  /* On hover, use the main accent color */
+  background-color: @primary;
+  color: @on_primary;
+}
+
+#workspaces button.active {
+  /* This sets the background for the active button */
+  background-color: @primary_fixed;
+  min-width: 25px;
+}
+
+#workspaces button.active label {
+  /* This *specifically* targets the number inside the button */
+  color: @on_primary_fixed;
+}
+
+#workspaces button.urgent {
+  /* Use the "error" theme colors for urgent */
+  background-color: @error_container;
+  color: @on_error_container;
+}
+/* This block styles ALL other modules */
+#clock,
+#battery,
+#backlight,
+#pulseaudio,
+#network,
+#custom-logo,
+#bluetooth,
+#custom-spotify,
+#custom-notification,
+#cpu,
+#tray,
+/*#memory,*/
+#window,
+#mpris {
+  padding: 0.3rem 0.6rem;
+  margin: 0.4rem 0.25rem;
+  border-radius: 6px;
+  /* All modules use the same solid background */
+  background-color: @surface_container_highest;
+}
+
+#mpris.playing {
+  /* Use the secondary accent for "playing" */
+  color: @secondary;
+}
+
+#mpris.paused {
+  color: @on_surface_variant;
+}
+
+#pulseaudio.muted {
+  color: @on_surface_variant;
+}
+
+window#waybar.empty #window {
+  background-color: transparent;
+}
+
+#battery {
+    /* "Good" battery state can use the main text color */
+    color: @on_surface;
+    border-radius: 6px;
+    margin-right: 5px;
+    border-left: 10px;
+}
+#battery.warning {
+    /* Warning state can use a secondary/tertiary accent */
+    color: @tertiary;
+}
+#battery.critical {
+    /* Critical state uses the main error color */
+    color: @error;
+} 
+
+tooltip {
+  background-color: @background;
+  border: 2px solid @on_surface_variant;
+}

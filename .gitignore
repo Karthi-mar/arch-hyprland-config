@@ -1,0 +1,10 @@
+# Ignore system-generated or cache folders
+*.log
+.cache/
+flatpak/
+Trash/
+yay/
+pulse/
+dconf/
+nvim/lazy/
+nvim/site/
